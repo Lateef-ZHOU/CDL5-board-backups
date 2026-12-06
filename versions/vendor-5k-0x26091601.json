@@ -1,0 +1,31 @@
+{
+  "tag": "vendor-5k-0x26091601",
+  "title": "CDL5 5 kHz 供应商镜像",
+  "pl": "0x26091601",
+  "profile": 8,
+  "rate_hz": 5000,
+  "description": "供应商 capture-5k 参考快照，含启动件和原始 .cdl5fw 固件包。",
+  "files": {
+    "BOOT.BIN": {
+      "bytes": 27756036,
+      "sha256": "0b11137fbc2a1bf007e087ced7abb52100ace79c5dac3fb5e5a5e36c022d5ebb"
+    },
+    "boot.scr": {
+      "bytes": 2096,
+      "sha256": "090d31215f02b8ee3d39dc7b95fe31e530ccd91e9fd5a6a9e193f34c92bdb394"
+    },
+    "image.ub": {
+      "bytes": 16995724,
+      "sha256": "8416e41b9389937682ce2c748d2e0b522e757257615782006b16c8e74f4f6063"
+    },
+    "capture-5k.cdl5fw": {
+      "bytes": 30117881,
+      "sha256": "ac0b8be048bdd3874138bcf70791b4ceefec7b4004a2e016007bd077a94d2f19"
+    }
+  },
+  "asset": {
+    "name": "vendor-5k-0x26091601.tar.gz.age",
+    "bytes": 50766437,
+    "sha256": "2a8b3a7eac8812d1de81da22c6c510163546ab24cae93601f0a1cea0d5182d66"
+  }
+}

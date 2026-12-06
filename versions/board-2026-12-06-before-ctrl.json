@@ -1,0 +1,36 @@
+{
+  "tag": "board-2026-12-06-before-ctrl",
+  "title": "2026-12-06 板卡部署前镜像",
+  "pl": "0x26111901",
+  "profile": 7,
+  "rate_hz": 10000,
+  "description": "引入 cdl5_ctrl 之前从板卡留存的 SD 启动件和应用归档。",
+  "dma_proxy_ko_sha256": "6fbcd0450d62c48e54de042a5474072c3ea69e5be421d9d6c8390a00d1d75c0e",
+  "files": {
+    "BOOT.BIN": {
+      "bytes": 27756036,
+      "sha256": "a18d6c3fef2986dd15a744027bf21fb25e1cf0ea96d9fcdc38874fd4de2e7ad0"
+    },
+    "boot.scr": {
+      "bytes": 2007,
+      "sha256": "80712109b2b5a70f03492f5ec79cd6ad25ec74f826e17c7ef8cbe35e487b0c8b"
+    },
+    "image.ub": {
+      "bytes": 21296160,
+      "sha256": "467c6958cea9c7ec328db075a825417d23f3334a76e5de93fb8d937e09742a62"
+    },
+    "root-home.tar.gz": {
+      "bytes": 1203837,
+      "sha256": "2c71fb5f5ada3af1f39655e8351ba237b0c232ab73bb043578423f9a98d46cef"
+    },
+    "root-home.tar.gz.sha256": {
+      "bytes": 83,
+      "sha256": "0b3ed7b458dc7f7827b73d4f47701b4ec12cae275c066303c642d005bec92a29"
+    }
+  },
+  "asset": {
+    "name": "board-2026-12-06-before-ctrl.tar.gz.age",
+    "bytes": 27110737,
+    "sha256": "db7b62cec4c1fa4c132f0c5ac88aeff4ca3fa9f0dc7ee78234af88b35f02ca05"
+  }
+}

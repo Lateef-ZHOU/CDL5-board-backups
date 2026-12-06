@@ -1,0 +1,33 @@
+/include/ "system-conf.dtsi"
+/ {
+	cdl5_dma_proxy: cdl5-dma-proxy {
+		compatible = "xlnx,cdl5-dma-proxy";
+		dmas = <&axi_dma_0 1>;
+		dma-names = "rx";
+		buffer-size = <4194304>;
+	};
+};
+
+/* Reuse the 4 KiB control resource generated from the hardware handoff. */
+&m_axi_pl_ctrl {
+	compatible = "xlnx,cdl5-pl-ctrl";
+};
+
+/* AXU9EGB onboard eMMC: MTFC8GAKAJCN-4M is wired as an 8-bit device on
+ * SDHCI0 (MIO13..22).  Keep the runtime device tree aligned with the PS
+ * hardware configuration and the board schematic.
+ */
+&sdhci0 {
+	bus-width = <8>;
+	non-removable;
+	mmc-hs200-1_8v;
+};
+
+/* AXU9EGB MicroSD: keep Linux in 3.3 V/default-speed mode.
+ * U-Boot can load image.ub, but Linux SDR104 tuning is unstable without this
+ * override on the ALINX reference projects.
+ */
+&sdhci1 {
+	disable-wp;
+	no-1-8-v;
+};

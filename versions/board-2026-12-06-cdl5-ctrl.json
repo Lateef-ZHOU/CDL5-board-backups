@@ -1,0 +1,36 @@
+{
+  "tag": "board-2026-12-06-cdl5-ctrl",
+  "title": "2026-12-06 cdl5_ctrl 板卡镜像",
+  "pl": "0x26111901",
+  "profile": 7,
+  "rate_hz": 10000,
+  "description": "已重启验收的配套镜像。image.ub 含更新的设备树，root-home.tar.gz 含 cdl5_ctrl 和 bridge-cdl5。",
+  "dma_proxy_ko_sha256": "6fbcd0450d62c48e54de042a5474072c3ea69e5be421d9d6c8390a00d1d75c0e",
+  "files": {
+    "BOOT.BIN": {
+      "bytes": 27756036,
+      "sha256": "a18d6c3fef2986dd15a744027bf21fb25e1cf0ea96d9fcdc38874fd4de2e7ad0"
+    },
+    "boot.scr": {
+      "bytes": 2007,
+      "sha256": "80712109b2b5a70f03492f5ec79cd6ad25ec74f826e17c7ef8cbe35e487b0c8b"
+    },
+    "image.ub": {
+      "bytes": 21291748,
+      "sha256": "eba0576ac6d00f4cb719c0456092b40eda0661baa472952a0c69b8144126bae3"
+    },
+    "root-home.tar.gz": {
+      "bytes": 1324829,
+      "sha256": "5ccfeaac444cc018a9a370a446a5d7a7234faec03b76affd2ed9ced904592ea0"
+    },
+    "root-home.tar.gz.sha256": {
+      "bytes": 83,
+      "sha256": "3b9eaa0cb6ff7537d233c510e40f931871b77cde5ffebc9699f6cb2128f00e41"
+    }
+  },
+  "asset": {
+    "name": "board-2026-12-06-cdl5-ctrl.tar.gz.age",
+    "bytes": 27231782,
+    "sha256": "f3162aa5fe60c7bec968a51b0a25d176b2770e71fcfb3536a980b0b5d3a9063b"
+  }
+}

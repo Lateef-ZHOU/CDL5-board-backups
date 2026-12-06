@@ -1,0 +1,9 @@
+*.age
+*.agekey
+*.tar
+*.tar.gz
+*.cdl5fw
+BOOT.BIN
+image.ub
+boot.scr
+recovery-key.txt
